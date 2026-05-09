@@ -1,0 +1,414 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — ToyJoy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- inline SVG sprite -->
+  <svg id="icons-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <symbol id="cart" viewBox="0 0 24 24" fill="none">
+      <path d="M3.25 5.25h3l2 11.5a2 2 0 0 0 2 1.75h9a2 2 0 0 0 2-1.5L21.75 10H8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="10" cy="20" r="1.5" stroke="currentColor" stroke-width="1.75"/>
+      <circle cx="18.5" cy="20" r="1.5" stroke="currentColor" stroke-width="1.75"/>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 24 24" fill="none">
+      <path d="M12 20s-7-4.9-7-10.2C5 7.45 7.46 5.5 10.1 5.5c1.55 0 2.98.78 3.9 2.05a4.55 4.55 0 0 1 3.9-2.05C20.54 5.5 23 7.45 23 9.8 23 15.1 12 20 12 20Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="heart-filled" viewBox="0 0 24 24">
+      <path d="M12 20s-7-4.9-7-10.2C5 7.45 7.46 5.5 10.1 5.5c1.55 0 2.98.78 3.9 2.05a4.55 4.55 0 0 1 3.9-2.05C20.54 5.5 23 7.45 23 9.8 23 15.1 12 20 12 20Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="user" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="8.5" r="3.5" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M5.5 20.25v-.5a5 5 0 0 1 5-5h3a5 5 0 0 1 5 5v.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="map-pin" viewBox="0 0 24 24" fill="none">
+      <path d="M12 21s6-5.4 6-11a6 6 0 1 0-12 0c0 5.6 6 11 6 11Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="12" cy="10" r="2.25" stroke="currentColor" stroke-width="1.75"/>
+    </symbol>
+    <symbol id="search" viewBox="0 0 24 24" fill="none">
+      <circle cx="10.5" cy="10.5" r="5.75" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="trash" viewBox="0 0 24 24" fill="none">
+      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 1.75h6a2 2 0 0 0 2-1.75l1-12M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="lock" viewBox="0 0 24 24" fill="none">
+      <rect x="5" y="10.5" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+      <circle cx="12" cy="15.5" r="1.25" fill="currentColor" stroke="none"/>
+    </symbol>
+    <symbol id="zap" viewBox="0 0 24 24" fill="none">
+      <path d="M13 2 4 13.5h7L11 22l9-11.5h-7L13 2Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="share" viewBox="0 0 24 24" fill="none">
+      <circle cx="18" cy="5" r="2.75" stroke="currentColor" stroke-width="1.75"/>
+      <circle cx="6" cy="12" r="2.75" stroke="currentColor" stroke-width="1.75"/>
+      <circle cx="18" cy="19" r="2.75" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M8.59 13.51 15.42 17.49M15.41 6.51 8.59 10.49" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="external-link" viewBox="0 0 24 24" fill="none">
+      <path d="M14 5h5v5M10 14 19 5M7 19h10a2 2 0 0 0 2-2V9" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 24 24" fill="none">
+      <path d="M12 3.25 14.62 9l6.63.58-5.06 4.06 1.74 6.61L12 17.93 6.06 20.24l1.74-6.61L2.74 9.58 9.38 9 12 3.25Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="truck" viewBox="0 0 24 24" fill="none">
+      <path d="M14 16V6H3v11h3.5m7.5 0h5V11l-3-3h-2M3 17h13" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="8" cy="17" r="1.75" stroke="currentColor" stroke-width="1.75"/>
+      <circle cx="17" cy="17" r="1.75" stroke="currentColor" stroke-width="1.75"/>
+    </symbol>
+    <symbol id="shield" viewBox="0 0 24 24" fill="none">
+      <path d="M12 21c4.67-2.67 8-7 8-12V5l-8-3-8 3v4c0 5 3.33 9.33 8 12Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="rotate-ccw" viewBox="0 0 24 24" fill="none">
+      <path d="M3 12a9 9 0 1 0 3-6.7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+      <path d="M3 4v5h5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="grid" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
+      <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
+      <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
+      <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
+    </symbol>
+    <symbol id="list" viewBox="0 0 24 24" fill="none">
+      <path d="M9 6h12M9 12h12M9 18h12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+      <circle cx="5" cy="6" r="1.25" fill="currentColor"/>
+      <circle cx="5" cy="12" r="1.25" fill="currentColor"/>
+      <circle cx="5" cy="18" r="1.25" fill="currentColor"/>
+    </symbol>
+    <symbol id="play" viewBox="0 0 24 24" fill="none">
+      <path d="M8 5.5v13l11-6.5-11-6.5Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="coin" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="8.25" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M12 7.75v8.5M9.75 12h4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="clipboard" viewBox="0 0 24 24" fill="none">
+      <path d="M9 5h-.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="8" y="3" width="8" height="4" rx="1.25" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M9 11h10M9 15h10M9 19h6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="gift" viewBox="0 0 24 24" fill="none">
+      <rect x="3" y="11" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M12 11v12M3 16h18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+      <path d="M12 11h-1.5a3.25 3.25 0 0 1 0-6.5c1.85 0 2.9 1 3.5 2.2.6-1.2 1.65-2.2 3.5-2.2a3.25 3.25 0 0 1 0 6.5H12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="check" viewBox="0 0 24 24" fill="none">
+      <path d="m5 12.5 4.5 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="medal" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="14" r="5.25" stroke="currentColor" stroke-width="1.75"/>
+      <path d="M8.5 8.5 6 3l4.5 2L12 9l1.5-4L18 3l-2.5 5.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M10.5 14.25 12 15.5l2.5-3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="age-1" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
+      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">1</text>
+    </symbol>
+    <symbol id="age-2" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
+      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">2</text>
+    </symbol>
+    <symbol id="age-3" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
+      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">3</text>
+    </symbol>
+    <symbol id="age-4" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
+      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">4</text>
+    </symbol>
+    <symbol id="age-5" viewBox="0 0 24 24" fill="none">
+      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
+      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">5</text>
+    </symbol>
+    <symbol id="age-6" viewBox="0 0 24 24" fill="none">
+      <circle cx="8" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="16" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="8" cy="16" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+      <circle cx="16" cy="16" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+    </symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="topbar-left">
+      <img src="photo/Лого пнг.png" alt="ToyJoy" class="logo-img">
+      <div>
+        <div class="logo">ToyJoy</div>
+        <div class="muted small logo-tagline">Радость в каждой игре</div>
+      </div>
+    </div>
+    <div class="topbar-search">
+      <input class="search" placeholder="Поиск игрушек, брендов, категорий..." aria-label="Поиск">
+      <button type="button" class="btn primary search-btn">Найти</button>
+    </div>
+    <div class="topbar-right">
+      <span class="loc-chip"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg>Казахстан</span>
+      <a href="favorites.html" class="icon-pill" aria-label="Избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg><span class="badge">12</span></a>
+      <a href="cart.html" class="icon-pill" aria-label="Корзина"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg><span class="badge">3</span></a>
+      <a href="profile.html" class="user-chip">
+        <span class="avatar"><img src="photo/Мишка товар.png" alt="" class="avatar-photo"></span>
+        <span>
+          <strong>Алия</strong>
+          <span class="muted block">1 250 баллов</span>
+        </span>
+      </a>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="card menu">
+        <nav>
+          <a href="index.html"><span class="menu-icon"><img src="photo/Категория МЯГКИЕ ИГРУШКИ.png" alt=""></span>Главная</a>
+          <a class="active" href="catalog.html"><span class="menu-icon"><img src="photo/Категория МАШИНКИ.png" alt=""></span>Каталог</a>
+          <a href="quiz.html"><span class="menu-icon"><img src="photo/Категория РАЗВИВАЮШИЕ.png" alt=""></span>Подобрать игрушку<span class="tag">NEW</span></a>
+          <a href="promo.html"><span class="menu-icon"><img src="photo/скидка 20проц.png" alt=""></span>Акции</a>
+          <a href="blog.html"><span class="menu-icon"><img src="photo/Категория ТВОРЧЕСТВО.png" alt=""></span>Блог для родителей</a>
+        </nav>
+      </div>
+      <div class="card categories-card">
+        <div class="card-header">
+          <h3>Категории</h3>
+        </div>
+        <div class="category-list">
+          <a href="catalog.html"><img src="photo/Категория КОНСТРУКТОРЫ.png" alt=""><span>Конструкторы</span></a>
+          <a href="catalog.html"><img src="photo/Категоия МЯГКИЕ ИГРУШКИ.png" alt=""><span>Мягкие игрушки</span></a>
+          <a href="catalog.html"><img src="photo/Категория КУКЛЫ.png" alt=""><span>Куклы</span></a>
+          <a href="catalog.html"><img src="photo/Категория МАШИНКИ.png" alt=""><span>Машинки</span></a>
+          <a href="catalog.html"><img src="photo/Категория РАЗВИВАЮШИЕ.png" alt=""><span>Развивающие</span></a>
+          <a href="catalog.html"><img src="photo/Категория ТВОРЧЕСТВО.png" alt=""><span>Творчество</span></a>
+        </div>
+        <button type="button" class="btn ghost full-width">Смотреть все</button>
+      </div>
+      <div class="card promo-card">
+        <img src="photo/Подарок фото.png" alt="" class="promo-img">
+        <div>
+          <div class="muted">Бонусы за покупки</div>
+          <h3>Копите баллы и получайте скидки на новые игрушки</h3>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content" data-catalog-root>
+      <section class="catalog-head">
+        <div>
+          <div class="breadcrumbs"><a href="index.html">Главная</a> › Каталог</div>
+          <h2>Каталог товаров</h2>
+          <div class="tag-count">Подобрано: <span data-catalog-count>8</span> · всего в каталоге 2 567 позиций</div>
+        </div>
+        <div class="banner-card">
+          <div>
+            <div class="muted">До −30% на хиты продаж!</div>
+            <h3>Успейте купить любимые игрушки</h3>
+          </div>
+          <a class="btn ghost" href="promo.html">Смотреть все</a>
+        </div>
+      </section>
+
+      <section class="pill-grid" data-category-pills>
+        <div class="pill active">Все товары</div>
+        <div class="pill">Конструкторы</div>
+        <div class="pill">Мягкие игрушки</div>
+        <div class="pill">Куклы</div>
+        <div class="pill">Машинки</div>
+        <div class="pill">Развивающие</div>
+        <div class="pill">Творчество</div>
+      </section>
+
+      <section class="catalog-grid-section">
+        <div id="catalog-filter-panel" class="filter-panel card" data-catalog-filter-panel>
+          <a href="#" class="filter-reset" data-filter-reset>Сбросить все</a>
+          <h3>Фильтры</h3>
+          <label>Категория
+            <select name="filter-category">
+              <option value="">Все категории</option>
+              <option value="constructor">Конструкторы</option>
+              <option value="soft">Мягкие игрушки</option>
+              <option value="dolls">Куклы</option>
+              <option value="cars">Машинки</option>
+              <option value="edu">Развивающие</option>
+              <option value="craft">Творчество</option>
+            </select>
+          </label>
+          <div>
+            <div style="font-weight:600;margin-bottom:8px;">Возраст ребёнка</div>
+            <div class="age-chips" data-age-chips>
+              <button type="button" class="active" data-age-range="any">Любой</button>
+              <button type="button" data-age-range="0-1">0–1</button>
+              <button type="button" data-age-range="1-3">1–3</button>
+              <button type="button" data-age-range="3-5">3–5</button>
+              <button type="button" data-age-range="5-7">5–7</button>
+              <button type="button" data-age-range="7-18">7+</button>
+            </div>
+          </div>
+          <label>Цена, ₸
+            <div class="price-range">
+              <input type="number" name="price-min" placeholder="от" value="0" min="0">
+              <input type="number" name="price-max" placeholder="до" value="500000" min="0">
+            </div>
+          </label>
+          <label>Бренд
+            <select name="filter-brand">
+              <option value="">Все бренды</option>
+              <option value="lego">LEGO</option>
+              <option value="hasbro">Hasbro</option>
+              <option value="mattel">Mattel</option>
+              <option value="toyland">ToyLand</option>
+            </select>
+          </label>
+          <label>Рейтинг
+            <select name="filter-rating">
+              <option value="">Любой</option>
+              <option value="4.5">4.5+</option>
+              <option value="4.0">4.0+</option>
+            </select>
+          </label>
+          <button type="button" class="btn primary full-width" data-catalog-apply>Показать</button>
+        </div>
+
+        <div class="catalog-products">
+          <div class="product-actions">
+            <div>Сортировка: <select><option>Популярные</option><option>По цене</option><option>По скидке</option></select></div>
+            <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+              <span class="muted">Вид:</span>
+              <div class="view-toggle" data-view-toggle>
+                <button type="button" class="on" title="Сетка"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#grid" href="#grid"></use></svg></button>
+                <button type="button" title="Список"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#list" href="#list"></use></svg></button>
+              </div>
+              <span>Показывать: <select><option>24</option><option>48</option></select></span>
+            </div>
+          </div>
+
+          <div class="catalog-grid-4" data-catalog-grid>
+            <article class="product-rich" data-product-card data-category="dolls" data-age-min="4" data-age-max="8" data-price="22990" data-brand="mattel" data-rating="4.9">
+              <span class="card-badge hit">Хит</span>
+              <button type="button" class="wish-btn" aria-label="В избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg></button>
+              <a href="product.html">
+                <div class="thumb"><img src="photo/Домик  товар.png" alt=""></div>
+                <div class="rating-row"><span class="star">★</span>4.9 <span class="muted">(214)</span></div>
+                <h4>Кукольный домик</h4>
+                <div class="age-muted">4–8 лет</div>
+                <div class="price">22 990 ₸</div>
+              </a>
+              <button type="button" class="cart-add-btn" aria-label="В корзину"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg></button>
+            </article>
+            <article class="product-rich" data-product-card data-category="soft" data-age-min="0" data-age-max="6" data-price="6990" data-brand="toyland" data-rating="4.8">
+              <span class="card-badge discount">−15%</span>
+              <button type="button" class="wish-btn" aria-label="В избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg></button>
+              <a href="product.html">
+                <div class="thumb"><img src="photo/Мишка товар.png" alt=""></div>
+                <div class="rating-row"><span class="star">★</span>4.8 <span class="muted">(96)</span></div>
+                <h4>Мягкий мишка</h4>
+                <div class="age-muted">0+</div>
+                <div class="price"><span class="old-price">8 200 ₸</span> 6 990 ₸</div>
+              </a>
+              <button type="button" class="cart-add-btn" aria-label="В корзину"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg></button>
+            </article>
+            <article class="product-rich" data-product-card data-category="constructor" data-age-min="3" data-age-max="7" data-price="12990" data-brand="lego" data-rating="4.9">
+              <span class="card-badge new">Новинка</span>
+              <button type="button" class="wish-btn" aria-label="В избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg></button>
+              <a href="product.html">
+                <div class="thumb"><img src="photo/Конструктор товар.png" alt=""></div>
+                <div class="rating-row"><span class="star">★</span>4.9 <span class="muted">(128)</span></div>
+                <h4>Магнитный конструктор</h4>
+                <div class="age-muted">3–7 лет</div>
+                <div class="price">12 990 ₸</div>
+              </a>
+              <button type="button" class="cart-add-btn" aria-label="В корзину"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg></button>
+            </article>
+            <article class="product-rich" data-product-card data-category="cars" data-age-min="1" data-age-max="4" data-price="9990" data-brand="hasbro" data-rating="4.7">
+              <button type="button" class="wish-btn" aria-label="В избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg></button>
+              <a href="product.html">
+                <div class="thumb"><img src="photo/Машина товар.png" alt=""></div>
+                <div class="rating-row"><span class="star">★</span>4.7 <span class="muted">(54)</span></div>
+                <h4>Машинка-каталка</h4>
+                <div class="age-muted">1–4 года</div>
+                <div class="price">9 990 ₸</div>
+              </a>
+              <button type="button" class="cart-add-btn" aria-label="В корзину"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg></button>
+            </article>
+            <article class="product-rich" data-product-card data-category="edu" data-age-min="1" data-age-max="3" data-price="6990" data-brand="toyland" data-rating="4.9">
+              <button type="button" class="wish-btn" aria-label="В избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg></button>
+              <a href="product.html">
+                <div class="thumb"><img src="photo/Мышление товар.png" alt=""></div>
+                <div class="rating-row"><span class="star">★</span>4.9 <span class="muted">(312)</span></div>
+                <h4>Бизикуб развивающий</h4>
+                <div class="age-muted">1–3 года</div>
+                <div class="price">6 990 ₸</div>
+              </a>
+              <button type="button" class="cart-add-btn" aria-label="В корзину"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg></button>
+            </article>
+            <article class="product-rich" data-product-card data-category="constructor" data-age-min="3" data-age-max="6" data-price="3490" data-brand="lego" data-rating="4.6">
+              <button type="button" class="wish-btn" aria-label="В избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg></button>
+              <a href="product.html">
+                <div class="thumb"><img src="photo/Товар 1.jfif" alt=""></div>
+                <div class="rating-row"><span class="star">★</span>4.6 <span class="muted">(41)</span></div>
+                <h4>Набор фигурок</h4>
+                <div class="age-muted">3–6 лет</div>
+                <div class="price">3 490 ₸</div>
+              </a>
+              <button type="button" class="cart-add-btn" aria-label="В корзину"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg></button>
+            </article>
+            <article class="product-rich" data-product-card data-category="craft" data-age-min="4" data-age-max="8" data-price="3790" data-brand="hasbro" data-rating="4.5">
+              <button type="button" class="wish-btn" aria-label="В избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg></button>
+              <a href="product.html">
+                <div class="thumb"><img src="photo/Товар 2.jfif" alt=""></div>
+                <div class="rating-row"><span class="star">★</span>4.5 <span class="muted">(33)</span></div>
+                <h4>Ролевой набор</h4>
+                <div class="age-muted">4–8 лет</div>
+                <div class="price">3 790 ₸</div>
+              </a>
+              <button type="button" class="cart-add-btn" aria-label="В корзину"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg></button>
+            </article>
+            <article class="product-rich" data-product-card data-category="edu" data-age-min="2" data-age-max="5" data-price="4190" data-brand="mattel" data-rating="4.8">
+              <button type="button" class="wish-btn" aria-label="В избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg></button>
+              <a href="product.html">
+                <div class="thumb"><img src="photo/Товар 3.jfif" alt=""></div>
+                <div class="rating-row"><span class="star">★</span>4.8 <span class="muted">(27)</span></div>
+                <h4>Красочный набор</h4>
+                <div class="age-muted">2–5 лет</div>
+                <div class="price">4 190 ₸</div>
+              </a>
+              <button type="button" class="cart-add-btn" aria-label="В корзину"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg></button>
+            </article>
+          </div>
+
+          <div class="pagination-bar">
+            <span class="current">1</span>
+            <button type="button">2</button>
+            <button type="button">3</button>
+            <span>…</span>
+            <button type="button">107</button>
+            <button type="button" aria-label="Далее">→</button>
+          </div>
+          <p class="muted" style="text-align:right;margin:0;" data-catalog-shown>Показано 8 из 8 на этой странице</p>
+        </div>
+      </section>
+
+      <div class="trust-strip">
+        <div class="trust-item">
+          <div class="ti"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg></div>
+          <div><strong>Быстрая доставка</strong><span class="muted">По всему Казахстану</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="ti"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg></div>
+          <div><strong>Оригинальные товары</strong><span class="muted">От официальных поставщиков</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="ti"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#medal" href="#medal"></use></svg></div>
+          <div><strong>Гарантия качества</strong><span class="muted">На все игрушки</span></div>
+        </div>
+        <div class="trust-item">
+          <div class="ti"><svg class="icon icon--md" aria-hidden="true"><use xlink:href="#medal" href="#medal"></use></svg></div>
+          <div><strong>Возврат за 14 дней</strong><span class="muted">Без сложных процедур</span></div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+  <script src="catalog-filters.js"></script>
+</body>
+</html>

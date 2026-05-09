@@ -1,0 +1,1325 @@
+[
+  {
+    "file": "blog.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "blog.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "blog.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "blog.html",
+    "line": 91,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Быстрая доставка</strong><span class=\"muted\">По всему Казахстану</span></div>"
+  },
+  {
+    "file": "blog.html",
+    "line": 95,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Оригинальные товары</strong><span class=\"muted\">От официальных поставщиков</span></div>"
+  },
+  {
+    "file": "blog.html",
+    "line": 99,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Гарантия качества</strong><span class=\"muted\">На все игрушки</span></div>"
+  },
+  {
+    "file": "blog.html",
+    "line": 103,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Возврат за 14 дней</strong><span class=\"muted\">Без сложных процедур</span></div>"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 74,
+    "prev": "          <div style=\"display:flex;align-items:center;gap:14px;\">",
+    "line_text": "            <svg class=\"icon icon--xl bonus-hero-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>",
+    "next": "            <div>"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 90,
+    "prev": "            </div>",
+    "line_text": "            <svg class=\"icon bonus-hero-ico-svg\" style=\"width:48px;height:48px;color:#ff4d93;\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>",
+    "next": "          </div>"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 98,
+    "prev": "        <div class=\"bonus-earn-grid\">",
+    "line_text": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Покупки</strong><p class=\"muted small\">До 5% от суммы заказа</p></div>",
+    "next": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Акции</strong><p class=\"muted small\">До +200 баллов</p></div>"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 99,
+    "prev": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Покупки</strong><p class=\"muted small\">До 5% от суммы заказа</p></div>",
+    "line_text": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Акции</strong><p class=\"muted small\">До +200 баллов</p></div>",
+    "next": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Рекомендации</strong><p class=\"muted small\">+100 баллов другу</p></div>"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 100,
+    "prev": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Акции</strong><p class=\"muted small\">До +200 баллов</p></div>",
+    "line_text": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Рекомендации</strong><p class=\"muted small\">+100 баллов другу</p></div>",
+    "next": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Подарки уровня</strong><p class=\"muted small\">Раз в год</p></div>"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 101,
+    "prev": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Рекомендации</strong><p class=\"muted small\">+100 баллов другу</p></div>",
+    "line_text": "          <div class=\"card\" style=\"padding:16px;text-align:center;\"><svg class=\"icon bonus-earn-ico-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Подарки уровня</strong><p class=\"muted small\">Раз в год</p></div>",
+    "next": "        </div>"
+  },
+  {
+    "file": "bonuses.html",
+    "line": 157,
+    "prev": "        <div>Баллы начисляются после получения заказа и становятся активными через 14 дней.</div>",
+    "line_text": "        <a class=\"btn primary\" href=\"promo.html\" style=\"display:inline-flex;align-items:center;gap:8px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Все акции</a>",
+    "next": "      </div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "cart.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "cart.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "cart.html",
+    "line": 75,
+    "prev": "            </label>",
+    "line_text": "            <button type=\"button\" class=\"btn ghost\" style=\"border:none;color:#ef4444;display:inline-flex;align-items:center;gap:8px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Удалить выбранные</button>",
+    "next": "          </div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 84,
+    "prev": "              <div class=\"muted small\">Артикул: 60374</div>",
+    "line_text": "              <div style=\"margin-top:8px;\"><span class=\"muted\" style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm icon-inline\" style=\"color:#16a34a;\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>В наличии</span> <span class=\"card-badge hit\" style=\"position:static;display:inline-block;margin-left:8px;\">Хит продаж</span></div>",
+    "next": "            </div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 88,
+    "prev": "            <div style=\"font-weight:800;font-size:18px;\">15 990 ₸</div>",
+    "line_text": "            <button type=\"button\" class=\"btn ghost\" style=\"padding:8px;border:none;\" aria-label=\"Удалить\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 97,
+    "prev": "              <div class=\"muted small\">Артикул: TJ-8821</div>",
+    "line_text": "              <div style=\"margin-top:8px;\"><span class=\"muted\" style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm icon-inline\" style=\"color:#16a34a;\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>В наличии</span> <span class=\"card-badge new\" style=\"position:static;display:inline-block;margin-left:8px;\">Новинка</span></div>",
+    "next": "            </div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 101,
+    "prev": "            <div style=\"font-weight:800;font-size:18px;\">6 990 ₸</div>",
+    "line_text": "            <button type=\"button\" class=\"btn ghost\" style=\"padding:8px;border:none;\" aria-label=\"Удалить\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 110,
+    "prev": "              <div class=\"muted small\">Артикул: RZ-4410</div>",
+    "line_text": "              <div style=\"margin-top:8px;\"><span class=\"muted\" style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm icon-inline\" style=\"color:#16a34a;\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>В наличии</span> <span style=\"background:#22c55e;color:#fff;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-left:8px;\">Умный выбор</span></div>",
+    "next": "            </div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 114,
+    "prev": "            <div style=\"font-weight:800;font-size:18px;\">6 990 ₸</div>",
+    "line_text": "            <button type=\"button\" class=\"btn ghost\" style=\"padding:8px;border:none;\" aria-label=\"Удалить\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 118,
+    "prev": "          <div class=\"cart-footer-actions\">",
+    "line_text": "            <button type=\"button\" class=\"btn ghost\" style=\"display:inline-flex;align-items:center;gap:8px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Добавить всё в избранное</button>",
+    "next": "            <button type=\"button\" class=\"btn ghost\" style=\"color:#ef4444;\">Очистить корзину</button>"
+  },
+  {
+    "file": "cart.html",
+    "line": 132,
+    "prev": "          <div class=\"summary-total\">Итого: 26 970 ₸</div>",
+    "line_text": "          <a class=\"btn primary\" href=\"checkout.html\" style=\"display:flex;align-items:center;justify-content:center;gap:10px;padding:14px;\"><svg class=\"icon icon--md icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Оформить заказ</a>",
+    "next": "          <button type=\"button\" class=\"btn ghost\" style=\"width:100%;padding:14px;display:inline-flex;align-items:center;justify-content:center;gap:10px;\"><svg class=\"icon icon--md icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Купить в 1 клик</button>"
+  },
+  {
+    "file": "cart.html",
+    "line": 133,
+    "prev": "          <a class=\"btn primary\" href=\"checkout.html\" style=\"display:flex;align-items:center;justify-content:center;gap:10px;padding:14px;\"><svg class=\"icon icon--md icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Оформить заказ</a>",
+    "line_text": "          <button type=\"button\" class=\"btn ghost\" style=\"width:100%;padding:14px;display:inline-flex;align-items:center;justify-content:center;gap:10px;\"><svg class=\"icon icon--md icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Купить в 1 клик</button>",
+    "next": "          <p class=\"muted small\" style=\"margin:0;\">Бесплатная доставка от 10 000 ₸ · Возврат 14 дней</p>"
+  },
+  {
+    "file": "cart.html",
+    "line": 140,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Быстрая доставка</strong><span class=\"muted\">По всему Казахстану</span></div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 144,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Оригинальные товары</strong><span class=\"muted\">От официальных поставщиков</span></div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 148,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Гарантия качества</strong><span class=\"muted\">На все игрушки</span></div>"
+  },
+  {
+    "file": "cart.html",
+    "line": 152,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Возврат за 14 дней</strong><span class=\"muted\">Без сложных процедур</span></div>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "catalog.html",
+    "line": 153,
+    "prev": "              <div class=\"view-toggle\" data-view-toggle>",
+    "line_text": "                <button type=\"button\" class=\"on\" title=\"Сетка\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "                <button type=\"button\" title=\"Список\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 154,
+    "prev": "                <button type=\"button\" class=\"on\" title=\"Сетка\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "line_text": "                <button type=\"button\" title=\"Список\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "              </div>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 163,
+    "prev": "              <span class=\"card-badge hit\">Хит</span>",
+    "line_text": "              <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "              <a href=\"product.html\">"
+  },
+  {
+    "file": "catalog.html",
+    "line": 171,
+    "prev": "              </a>",
+    "line_text": "              <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            </article>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 175,
+    "prev": "              <span class=\"card-badge discount\">−15%</span>",
+    "line_text": "              <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "              <a href=\"product.html\">"
+  },
+  {
+    "file": "catalog.html",
+    "line": 183,
+    "prev": "              </a>",
+    "line_text": "              <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            </article>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 187,
+    "prev": "              <span class=\"card-badge new\">Новинка</span>",
+    "line_text": "              <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "              <a href=\"product.html\">"
+  },
+  {
+    "file": "catalog.html",
+    "line": 195,
+    "prev": "              </a>",
+    "line_text": "              <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            </article>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 198,
+    "prev": "            <article class=\"product-rich\" data-product-card data-category=\"cars\" data-age-min=\"1\" data-age-max=\"4\" data-price=\"9990\" data-brand=\"hasbro\" data-rating=\"4.7\">",
+    "line_text": "              <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "              <a href=\"product.html\">"
+  },
+  {
+    "file": "catalog.html",
+    "line": 206,
+    "prev": "              </a>",
+    "line_text": "              <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            </article>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 209,
+    "prev": "            <article class=\"product-rich\" data-product-card data-category=\"edu\" data-age-min=\"1\" data-age-max=\"3\" data-price=\"6990\" data-brand=\"toyland\" data-rating=\"4.9\">",
+    "line_text": "              <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "              <a href=\"product.html\">"
+  },
+  {
+    "file": "catalog.html",
+    "line": 217,
+    "prev": "              </a>",
+    "line_text": "              <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            </article>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 220,
+    "prev": "            <article class=\"product-rich\" data-product-card data-category=\"constructor\" data-age-min=\"3\" data-age-max=\"6\" data-price=\"3490\" data-brand=\"lego\" data-rating=\"4.6\">",
+    "line_text": "              <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "              <a href=\"product.html\">"
+  },
+  {
+    "file": "catalog.html",
+    "line": 228,
+    "prev": "              </a>",
+    "line_text": "              <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            </article>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 231,
+    "prev": "            <article class=\"product-rich\" data-product-card data-category=\"craft\" data-age-min=\"4\" data-age-max=\"8\" data-price=\"3790\" data-brand=\"hasbro\" data-rating=\"4.5\">",
+    "line_text": "              <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "              <a href=\"product.html\">"
+  },
+  {
+    "file": "catalog.html",
+    "line": 239,
+    "prev": "              </a>",
+    "line_text": "              <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            </article>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 242,
+    "prev": "            <article class=\"product-rich\" data-product-card data-category=\"edu\" data-age-min=\"2\" data-age-max=\"5\" data-price=\"4190\" data-brand=\"mattel\" data-rating=\"4.8\">",
+    "line_text": "              <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "              <a href=\"product.html\">"
+  },
+  {
+    "file": "catalog.html",
+    "line": 250,
+    "prev": "              </a>",
+    "line_text": "              <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            </article>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 268,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Быстрая доставка</strong><span class=\"muted\">По всему Казахстану</span></div>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 272,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Оригинальные товары</strong><span class=\"muted\">От официальных поставщиков</span></div>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 276,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Гарантия качества</strong><span class=\"muted\">На все игрушки</span></div>"
+  },
+  {
+    "file": "catalog.html",
+    "line": 280,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Возврат за 14 дней</strong><span class=\"muted\">Без сложных процедур</span></div>"
+  },
+  {
+    "file": "checkout.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "checkout.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "checkout.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "favorites.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "favorites.html",
+    "line": 69,
+    "prev": "        <div>",
+    "line_text": "          <h1 style=\"margin:0;font-size:30px;display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--lg section-ico\" style=\"color:#ff4d93;\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg> Избранное</h1>",
+    "next": "          <p class=\"muted\" style=\"margin:6px 0 0;\">Товары, которые вам понравились</p>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 73,
+    "prev": "        <div style=\"display:flex;gap:10px;flex-wrap:wrap;\">",
+    "line_text": "          <button type=\"button\" class=\"btn ghost\" style=\"display:inline-flex;align-items:center;gap:8px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Поделиться списком</button>",
+    "next": "          <button type=\"button\" class=\"btn ghost\" style=\"color:#ef4444;\">Очистить избранное</button>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 91,
+    "prev": "            <span class=\"card-badge new\" style=\"background:#22c55e;\">Умный выбор</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"Убрать из избранного\" style=\"color:#ff2f76;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "favorites.html",
+    "line": 99,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 103,
+    "prev": "            <span class=\"card-badge hit\">Хит</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "favorites.html",
+    "line": 111,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 115,
+    "prev": "            <span class=\"card-badge new\">Новинка</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "favorites.html",
+    "line": 123,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 126,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "favorites.html",
+    "line": 134,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 137,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "favorites.html",
+    "line": 145,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 160,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Быстрая доставка</strong><span class=\"muted\">По всему Казахстану</span></div>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 164,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Оригинальные товары</strong><span class=\"muted\">От официальных поставщиков</span></div>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 168,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Гарантия качества</strong><span class=\"muted\">На все игрушки</span></div>"
+  },
+  {
+    "file": "favorites.html",
+    "line": 172,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Возврат за 14 дней</strong><span class=\"muted\">Без сложных процедур</span></div>"
+  },
+  {
+    "file": "index.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\" title=\"Регион\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "index.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\" title=\"Регион\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "index.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "index.html",
+    "line": 128,
+    "prev": "        <div class=\"section-head\">",
+    "line_text": "          <h2><svg class=\"icon icon--lg section-ico\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg> Популярные товары</h2>",
+    "next": "          <a class=\"link-more\" href=\"catalog.html\">Смотреть все</a>"
+  },
+  {
+    "file": "index.html",
+    "line": 134,
+    "prev": "            <span class=\"card-badge hit\">Хит</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "index.html",
+    "line": 142,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "index.html",
+    "line": 146,
+    "prev": "            <span class=\"card-badge discount\">−15%</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "index.html",
+    "line": 154,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "index.html",
+    "line": 158,
+    "prev": "            <span class=\"card-badge new\">Новинка</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "index.html",
+    "line": 166,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "index.html",
+    "line": 169,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "index.html",
+    "line": 177,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "index.html",
+    "line": 181,
+    "prev": "            <span class=\"card-badge hit\">Хит</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "index.html",
+    "line": 189,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "index.html",
+    "line": 196,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Быстрая доставка</strong><span class=\"muted\">По всему Казахстану</span></div>"
+  },
+  {
+    "file": "index.html",
+    "line": 200,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Оригинальные товары</strong><span class=\"muted\">От официальных поставщиков</span></div>"
+  },
+  {
+    "file": "index.html",
+    "line": 204,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Гарантия качества</strong><span class=\"muted\">На все игрушки</span></div>"
+  },
+  {
+    "file": "index.html",
+    "line": 208,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Возврат за 14 дней</strong><span class=\"muted\">Без сложных процедур</span></div>"
+  },
+  {
+    "file": "payment.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "payment.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "payment.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "product.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "product.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "product.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "product.html",
+    "line": 72,
+    "prev": "            <span class=\"card-badge hit\" style=\"position:absolute;top:14px;left:14px;z-index:2;\">Хит продаж</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" style=\"top:14px;right:14px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <div class=\"mock-image\" style=\"min-height:320px;border-radius:22px;\">"
+  },
+  {
+    "file": "product.html",
+    "line": 92,
+    "prev": "          <div class=\"price\" style=\"font-size:32px;color:#ff2f76;margin-bottom:8px;\"><span class=\"old-price\" style=\"font-size:20px;\">18 990 ₸</span> 15 990 ₸</div>",
+    "line_text": "          <p class=\"muted\" style=\"margin:0 0 16px;display:flex;align-items:center;gap:8px;\"><svg class=\"icon icon--sm\" style=\"color:#16a34a;\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>В наличии · Доставка от 1 дня</p>",
+    "next": "          <div class=\"actions\" style=\"flex-direction:column;align-items:stretch;\">"
+  },
+  {
+    "file": "product.html",
+    "line": 94,
+    "prev": "          <div class=\"actions\" style=\"flex-direction:column;align-items:stretch;\">",
+    "line_text": "            <button type=\"button\" class=\"btn primary cart-add-btn\" style=\"padding:14px;display:inline-flex;align-items:center;justify-content:center;gap:10px;\"><svg class=\"icon icon--md icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Добавить в корзину</button>",
+    "next": "            <button type=\"button\" class=\"btn ghost\" style=\"padding:14px;display:inline-flex;align-items:center;justify-content:center;gap:10px;\"><svg class=\"icon icon--md icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Купить в 1 клик</button>"
+  },
+  {
+    "file": "product.html",
+    "line": 95,
+    "prev": "            <button type=\"button\" class=\"btn primary cart-add-btn\" style=\"padding:14px;display:inline-flex;align-items:center;justify-content:center;gap:10px;\"><svg class=\"icon icon--md icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Добавить в корзину</button>",
+    "line_text": "            <button type=\"button\" class=\"btn ghost\" style=\"padding:14px;display:inline-flex;align-items:center;justify-content:center;gap:10px;\"><svg class=\"icon icon--md icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Купить в 1 клик</button>",
+    "next": "          </div>"
+  },
+  {
+    "file": "product.html",
+    "line": 98,
+    "prev": "          <div style=\"display:flex;gap:16px;margin-top:14px;flex-wrap:wrap;font-size:14px;font-weight:600;\">",
+    "line_text": "            <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>В избранное</span>",
+    "next": "            <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Сравнить</span>"
+  },
+  {
+    "file": "product.html",
+    "line": 99,
+    "prev": "            <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>В избранное</span>",
+    "line_text": "            <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Сравнить</span>",
+    "next": "            <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Поделиться</span>"
+  },
+  {
+    "file": "product.html",
+    "line": 100,
+    "prev": "            <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Сравнить</span>",
+    "line_text": "            <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Поделиться</span>",
+    "next": "          </div>"
+  },
+  {
+    "file": "product.html",
+    "line": 110,
+    "prev": "        <div style=\"display:flex;flex-wrap:wrap;gap:14px;margin-bottom:16px;font-size:14px;font-weight:600;color:#4b5563;\">",
+    "line_text": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>6–8 лет</span>",
+    "next": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>502 детали</span>"
+  },
+  {
+    "file": "product.html",
+    "line": 111,
+    "prev": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>6–8 лет</span>",
+    "line_text": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>502 детали</span>",
+    "next": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>LEGO</span>"
+  },
+  {
+    "file": "product.html",
+    "line": 112,
+    "prev": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>502 детали</span>",
+    "line_text": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>LEGO</span>",
+    "next": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Серия City</span>"
+  },
+  {
+    "file": "product.html",
+    "line": 113,
+    "prev": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>LEGO</span>",
+    "line_text": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Серия City</span>",
+    "next": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Коробка 48×28×7 см</span>"
+  },
+  {
+    "file": "product.html",
+    "line": 114,
+    "prev": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Серия City</span>",
+    "line_text": "          <span style=\"display:inline-flex;align-items:center;gap:6px;\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Коробка 48×28×7 см</span>",
+    "next": "        </div>"
+  },
+  {
+    "file": "product.html",
+    "line": 134,
+    "prev": "            <p class=\"muted\">Смотреть обзор · 2:45</p>",
+    "line_text": "            <button type=\"button\" class=\"btn primary\" style=\"margin-top:8px;display:inline-flex;align-items:center;gap:8px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Смотреть</button>",
+    "next": "          </div>"
+  },
+  {
+    "file": "product.html",
+    "line": 147,
+    "prev": "            <span class=\"card-badge discount\">−20%</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "product.html",
+    "line": 154,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "product.html",
+    "line": 157,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "product.html",
+    "line": 164,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "product.html",
+    "line": 168,
+    "prev": "            <span class=\"card-badge new\">Новинка</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "product.html",
+    "line": 175,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "product.html",
+    "line": 178,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "product.html",
+    "line": 185,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "product.html",
+    "line": 188,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "product.html",
+    "line": 195,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "product.html",
+    "line": 202,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Быстрая доставка</strong><span class=\"muted\">По всему Казахстану</span></div>"
+  },
+  {
+    "file": "product.html",
+    "line": 206,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Оригинальные товары</strong><span class=\"muted\">От официальных поставщиков</span></div>"
+  },
+  {
+    "file": "product.html",
+    "line": 210,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Гарантия качества</strong><span class=\"muted\">На все игрушки</span></div>"
+  },
+  {
+    "file": "product.html",
+    "line": 214,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Возврат за 14 дней</strong><span class=\"muted\">Без сложных процедур</span></div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "profile.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "profile.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "profile.html",
+    "line": 75,
+    "prev": "          <div style=\"display:flex;align-items:center;gap:14px;\">",
+    "line_text": "            <div class=\"avatar\" style=\"width:64px;height:64px;border-radius:50%;overflow:hidden;background:#fff0f6;padding:0;display:grid;place-items:center;\"><svg class=\"icon icon--lg\" style=\"width:34px;height:34px;color:#ff4d93;\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "            <div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 86,
+    "prev": "          <div class=\"muted small\">Баллы</div>",
+    "line_text": "          <div style=\"font-size:28px;font-weight:800;display:flex;align-items:center;gap:10px;\">1 250 <svg class=\"icon bonus-hero-ico-svg\" style=\"width:40px;height:40px;\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div class=\"muted small\">1 балл = 1 ₸ при оплате</div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 92,
+    "prev": "          <div class=\"muted small\">Уровень</div>",
+    "line_text": "          <strong style=\"font-size:18px;display:flex;align-items:center;gap:8px;\">Звёздочка <svg class=\"icon icon--md icon-inline\" style=\"margin-right:0;color:#586071;\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></strong>",
+    "next": "          <div class=\"progress\" style=\"margin-top:10px;\"><span style=\"width:62%;\"></span></div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 101,
+    "prev": "        <div style=\"display:grid;gap:10px;\">",
+    "line_text": "          <a href=\"#\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Мои заказы</span> <span class=\"muted\">›</span></a>",
+    "next": "          <a href=\"favorites.html\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Избранное</span> <span class=\"muted\">›</span></a>"
+  },
+  {
+    "file": "profile.html",
+    "line": 102,
+    "prev": "          <a href=\"#\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Мои заказы</span> <span class=\"muted\">›</span></a>",
+    "line_text": "          <a href=\"favorites.html\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Избранное</span> <span class=\"muted\">›</span></a>",
+    "next": "          <a href=\"#\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Адреса доставки</span> <span class=\"muted\">›</span></a>"
+  },
+  {
+    "file": "profile.html",
+    "line": 103,
+    "prev": "          <a href=\"favorites.html\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Избранное</span> <span class=\"muted\">›</span></a>",
+    "line_text": "          <a href=\"#\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Адреса доставки</span> <span class=\"muted\">›</span></a>",
+    "next": "          <a href=\"bonuses.html\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Бонусы и уровни</span> <span class=\"muted\">›</span></a>"
+  },
+  {
+    "file": "profile.html",
+    "line": 104,
+    "prev": "          <a href=\"#\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Адреса доставки</span> <span class=\"muted\">›</span></a>",
+    "line_text": "          <a href=\"bonuses.html\" style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:14px;background:#fff9fc;border:1px solid #f3e4ec;font-weight:700;\"><span style=\"display:flex;align-items:center;gap:10px;\"><svg class=\"icon icon--sm icon-inline\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Бонусы и уровни</span> <span class=\"muted\">›</span></a>",
+    "next": "        </div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 109,
+    "prev": "      <div class=\"profile-stats-grid\">",
+    "line_text": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>12</strong><div class=\"muted small\">Заказы</div></div>",
+    "next": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>15</strong><div class=\"muted small\">Избранное</div></div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 110,
+    "prev": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>12</strong><div class=\"muted small\">Заказы</div></div>",
+    "line_text": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>15</strong><div class=\"muted small\">Избранное</div></div>",
+    "next": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>1 250</strong><div class=\"muted small\">Баллы</div></div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 111,
+    "prev": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>15</strong><div class=\"muted small\">Избранное</div></div>",
+    "line_text": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>1 250</strong><div class=\"muted small\">Баллы</div></div>",
+    "next": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>2</strong><div class=\"muted small\">Адреса</div></div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 112,
+    "prev": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>1 250</strong><div class=\"muted small\">Баллы</div></div>",
+    "line_text": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>2</strong><div class=\"muted small\">Адреса</div></div>",
+    "next": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>3</strong><div class=\"muted small\">Купоны</div></div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 113,
+    "prev": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>2</strong><div class=\"muted small\">Адреса</div></div>",
+    "line_text": "        <div class=\"card\" style=\"padding:14px;text-align:center;\"><svg class=\"icon stat-ico icon--lg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>3</strong><div class=\"muted small\">Купоны</div></div>",
+    "next": "      </div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 131,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Быстрая доставка</strong><span class=\"muted\">По всему Казахстану</span></div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 135,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Оригинальные товары</strong><span class=\"muted\">От официальных поставщиков</span></div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 139,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Гарантия качества</strong><span class=\"muted\">На все игрушки</span></div>"
+  },
+  {
+    "file": "profile.html",
+    "line": 143,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Возврат за 14 дней</strong><span class=\"muted\">Без сложных процедур</span></div>"
+  },
+  {
+    "file": "promo.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "promo.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "promo.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "promo.html",
+    "line": 95,
+    "prev": "            <span class=\"card-badge discount\">−20%</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "promo.html",
+    "line": 102,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "promo.html",
+    "line": 105,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "promo.html",
+    "line": 112,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "promo.html",
+    "line": 115,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "promo.html",
+    "line": 122,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "promo.html",
+    "line": 125,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "promo.html",
+    "line": 132,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "promo.html",
+    "line": 136,
+    "prev": "            <span class=\"card-badge hit\">Хит</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "promo.html",
+    "line": 143,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "promo.html",
+    "line": 150,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Быстрая доставка</strong><span class=\"muted\">По всему Казахстану</span></div>"
+  },
+  {
+    "file": "promo.html",
+    "line": 154,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Оригинальные товары</strong><span class=\"muted\">От официальных поставщиков</span></div>"
+  },
+  {
+    "file": "promo.html",
+    "line": 158,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Гарантия качества</strong><span class=\"muted\">На все игрушки</span></div>"
+  },
+  {
+    "file": "promo.html",
+    "line": 162,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Возврат за 14 дней</strong><span class=\"muted\">Без сложных процедур</span></div>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 23,
+    "prev": "    <div class=\"topbar-right\">",
+    "line_text": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "next": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 24,
+    "prev": "      <span class=\"loc-chip\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg>Казахстан</span>",
+    "line_text": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "next": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 25,
+    "prev": "      <a href=\"favorites.html\" class=\"icon-pill\" aria-label=\"Избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">12</span></a>",
+    "line_text": "      <a href=\"cart.html\" class=\"icon-pill\" aria-label=\"Корзина\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><span class=\"badge\">3</span></a>",
+    "next": "      <a href=\"profile.html\" class=\"user-chip\">"
+  },
+  {
+    "file": "quiz.html",
+    "line": 89,
+    "prev": "        <div class=\"age-picker\" style=\"margin:18px 0;\">",
+    "line_text": "          <button type=\"button\" class=\"age-card selected\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>0–1 год</strong></button>",
+    "next": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>1–3 года</strong></button>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 90,
+    "prev": "          <button type=\"button\" class=\"age-card selected\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>0–1 год</strong></button>",
+    "line_text": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>1–3 года</strong></button>",
+    "next": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>3–5 лет</strong></button>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 91,
+    "prev": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>1–3 года</strong></button>",
+    "line_text": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>3–5 лет</strong></button>",
+    "next": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>5–7 лет</strong></button>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 92,
+    "prev": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>3–5 лет</strong></button>",
+    "line_text": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>5–7 лет</strong></button>",
+    "next": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>7+ лет</strong></button>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 93,
+    "prev": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>5–7 лет</strong></button>",
+    "line_text": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>7+ лет</strong></button>",
+    "next": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Сразу несколько детей</strong></button>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 94,
+    "prev": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>7+ лет</strong></button>",
+    "line_text": "          <button type=\"button\" class=\"age-card\"><svg class=\"icon icon--lg age-card-svg\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg><strong>Сразу несколько детей</strong></button>",
+    "next": "        </div>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 110,
+    "prev": "            <span class=\"card-badge new\" style=\"background:#22c55e;\">Умный выбор</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "quiz.html",
+    "line": 118,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 122,
+    "prev": "            <span class=\"card-badge hit\">Хит</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "quiz.html",
+    "line": 130,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 134,
+    "prev": "            <span class=\"card-badge new\">Новинка</span>",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "quiz.html",
+    "line": 142,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 145,
+    "prev": "          <article class=\"product-rich\">",
+    "line_text": "            <button type=\"button\" class=\"wish-btn\" aria-label=\"В избранное\"><svg class=\"icon icon--sm\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "            <a href=\"product.html\">"
+  },
+  {
+    "file": "quiz.html",
+    "line": 153,
+    "prev": "            </a>",
+    "line_text": "            <button type=\"button\" class=\"cart-add-btn\" aria-label=\"В корзину\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></button>",
+    "next": "          </article>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 160,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Персональный подбор</strong><span class=\"muted\">Учитываем возраст и интересы</span></div>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 164,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Только безопасные игрушки</strong><span class=\"muted\">Сертифицированные товары</span></div>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 168,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Экономия времени</strong><span class=\"muted\">За пару минут</span></div>"
+  },
+  {
+    "file": "quiz.html",
+    "line": 172,
+    "prev": "        <div class=\"trust-item\">",
+    "line_text": "          <div class=\"ti\"><svg class=\"icon icon--md\" aria-hidden=\"true\"><use xlink:href=\"\\1\" href=\"\\1\"></use></svg></div>",
+    "next": "          <div><strong>Гарантия качества</strong><span class=\"muted\">Обмен и возврат 14 дней</span></div>"
+  }
+]
