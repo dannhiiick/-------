@@ -9,7 +9,10 @@
 <body>
   <!-- inline SVG sprite -->
   <svg id="icons-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <symbol id="cart" viewBox="0 0 24 24" fill="none">
+        <symbol id="home" viewBox="0 0 24 24" fill="none">
+      <path d="M3 10.5 12 3l9 7.5V21a1.5 1.5 0 0 1-1.5 1.5H15v-6h-6v6H4.5A1.5 1.5 0 0 1 3 21z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+    </symbol>
+<symbol id="cart" viewBox="0 0 24 24" fill="none">
       <path d="M3.25 5.25h3l2 11.5a2 2 0 0 0 2 1.75h9a2 2 0 0 0 2-1.5L21.75 10H8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="10" cy="20" r="1.5" stroke="currentColor" stroke-width="1.75"/>
       <circle cx="18.5" cy="20" r="1.5" stroke="currentColor" stroke-width="1.75"/>
@@ -146,7 +149,7 @@
     </div>
     <div class="topbar-right">
       <span class="loc-chip"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg>Казахстан</span>
-      <a href="favorites.html" class="icon-pill" aria-label="Избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg><span class="badge">12</span></a>
+      <a href="favorites.html" class="icon-pill" aria-label="Избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg><span class="badge">12</span></a>
       <a href="cart.html" class="icon-pill" aria-label="Корзина"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg><span class="badge">3</span></a>
       <a href="profile.html" class="user-chip">
         <span class="avatar"><img src="photo/Мишка товар.png" alt="" class="avatar-photo"></span>
@@ -159,7 +162,7 @@
     <aside class="sidebar">
       <div class="card menu">
         <nav>
-          <a href="index.html"><span class="menu-icon"><img src="photo/Категория МЯГКИЕ ИГРУШКИ.png" alt=""></span>Главная</a>
+          <a href="index.html"><span class="menu-icon"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#home" href="#home"></use></svg></span>Главная</a>
           <a href="cart.html"><span class="menu-icon"><img src="photo/скидка 20проц.png" alt=""></span>Корзина</a>
           <a href="checkout.html"><span class="menu-icon"><img src="photo/Подарок фото.png" alt=""></span>Оформление заказа</a>
           <a class="active" href="payment.html"><span class="menu-icon"><img src="photo/Бонусы за покупку.png" alt=""></span>Оплата</a>

@@ -9,7 +9,10 @@
 <body>
   <!-- inline SVG sprite -->
   <svg id="icons-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <symbol id="cart" viewBox="0 0 24 24" fill="none">
+        <symbol id="home" viewBox="0 0 24 24" fill="none">
+      <path d="M3 10.5 12 3l9 7.5V21a1.5 1.5 0 0 1-1.5 1.5H15v-6h-6v6H4.5A1.5 1.5 0 0 1 3 21z" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+    </symbol>
+<symbol id="cart" viewBox="0 0 24 24" fill="none">
       <path d="M3.25 5.25h3l2 11.5a2 2 0 0 0 2 1.75h9a2 2 0 0 0 2-1.5L21.75 10H8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="10" cy="20" r="1.5" stroke="currentColor" stroke-width="1.75"/>
       <circle cx="18.5" cy="20" r="1.5" stroke="currentColor" stroke-width="1.75"/>
@@ -146,7 +149,7 @@
     </div>
     <div class="topbar-right">
       <span class="loc-chip"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg>Казахстан</span>
-      <a href="favorites.html" class="icon-pill" aria-label="Избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg><span class="badge">12</span></a>
+      <a href="favorites.html" class="icon-pill" aria-label="Избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg><span class="badge">12</span></a>
       <a href="cart.html" class="icon-pill" aria-label="Корзина"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg><span class="badge">3</span></a>
       <a href="profile.html" class="user-chip">
         <span class="avatar"><img src="photo/Мишка товар.png" alt="" class="avatar-photo"></span>
@@ -159,22 +162,22 @@
     <aside class="sidebar">
       <div class="card menu">
         <nav>
-          <a href="index.html"><span class="menu-icon"><img src="photo/Категория МЯГКИЕ ИГРУШКИ.png" alt=""></span>Главная</a>
-          <a href="catalog.html"><span class="menu-icon"><img src="photo/Категория МАШИНКИ.png" alt=""></span>Каталог</a>
-          <a href="quiz.html"><span class="menu-icon"><img src="photo/Категория РАЗВИВАЮШИЕ.png" alt=""></span>Подобрать игрушку<span class="tag">NEW</span></a>
+          <a href="index.html"><span class="menu-icon"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#home" href="#home"></use></svg></span>Главная</a>
+          <a href="catalog.html"><span class="menu-icon"><img src="photo/Машинки.png" alt=""></span>Каталог</a>
+          <a href="quiz.html"><span class="menu-icon"><img src="photo/Развиваюшие.png" alt=""></span>Подобрать игрушку<span class="tag">NEW</span></a>
           <a href="promo.html"><span class="menu-icon"><img src="photo/скидка 20проц.png" alt=""></span>Акции</a>
-          <a href="blog.html"><span class="menu-icon"><img src="photo/Категория ТВОРЧЕСТВО.png" alt=""></span>Блог для родителей</a>
+          <a href="blog.html"><span class="menu-icon"><img src="photo/Творчество.png" alt=""></span>Блог для родителей</a>
         </nav>
       </div>
       <div class="card categories-card">
         <div class="card-header"><h3>Категории</h3></div>
         <div class="category-list">
-          <a href="catalog.html"><img src="photo/Категория КОНСТРУКТОРЫ.png" alt=""><span>Конструкторы</span></a>
-          <a href="catalog.html"><img src="photo/Категоия МЯГКИЕ ИГРУШКИ.png" alt=""><span>Мягкие игрушки</span></a>
-          <a href="catalog.html"><img src="photo/Категория КУКЛЫ.png" alt=""><span>Куклы</span></a>
-          <a href="catalog.html"><img src="photo/Категория МАШИНКИ.png" alt=""><span>Машинки</span></a>
-          <a href="catalog.html"><img src="photo/Категория РАЗВИВАЮШИЕ.png" alt=""><span>Развивающие</span></a>
-          <a href="catalog.html"><img src="photo/Категория ТВОРЧЕСТВО.png" alt=""><span>Творчество</span></a>
+          <a href="catalog.html"><img src="photo/Конструкторы.png" alt=""><span>Конструкторы</span></a>
+          <a href="catalog.html"><img src="photo/Мягкие.png" alt=""><span>Мягкие игрушки</span></a>
+          <a href="catalog.html"><img src="photo/Куклы.png" alt=""><span>Куклы</span></a>
+          <a href="catalog.html"><img src="photo/Машинки.png" alt=""><span>Машинки</span></a>
+          <a href="catalog.html"><img src="photo/Развиваюшие.png" alt=""><span>Развивающие</span></a>
+          <a href="catalog.html"><img src="photo/Творчество.png" alt=""><span>Творчество</span></a>
         </div>
         <button type="button" class="btn ghost full-width">Смотреть все</button>
       </div>

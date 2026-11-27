@@ -7,131 +7,56 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body class="page-home">
-  <!-- inline SVG sprite -->
-  <svg id="icons-sprite" aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden;" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
-    <symbol id="cart" viewBox="0 0 24 24" fill="none">
-      <path d="M3.25 5.25h3l2 11.5a2 2 0 0 0 2 1.75h9a2 2 0 0 0 2-1.5L21.75 10H8" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="10" cy="20" r="1.5" stroke="currentColor" stroke-width="1.75"/>
-      <circle cx="18.5" cy="20" r="1.5" stroke="currentColor" stroke-width="1.75"/>
+
+  <!-- SVG sprite used by <use href="#..."> icons on this page -->
+  <svg width="0" height="0" style="position:absolute; width:0; height:0; overflow:hidden" aria-hidden="true" focusable="false">
+    <symbol id="home" viewBox="0 0 24 24">
+      <path d="M3 10.5 12 3l9 7.5V21a1.5 1.5 0 0 1-1.5 1.5H15v-6h-6v6H4.5A1.5 1.5 0 0 1 3 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
     </symbol>
-    <symbol id="heart" viewBox="0 0 24 24" fill="none">
-      <path d="M12 20s-7-4.9-7-10.2C5 7.45 7.46 5.5 10.1 5.5c1.55 0 2.98.78 3.9 2.05a4.55 4.55 0 0 1 3.9-2.05C20.54 5.5 23 7.45 23 9.8 23 15.1 12 20 12 20Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <symbol id="map-pin" viewBox="0 0 24 24">
+      <path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="2"/>
     </symbol>
-    <symbol id="heart-filled" viewBox="0 0 24 24">
-      <path d="M12 20s-7-4.9-7-10.2C5 7.45 7.46 5.5 10.1 5.5c1.55 0 2.98.78 3.9 2.05a4.55 4.55 0 0 1 3.9-2.05C20.54 5.5 23 7.45 23 9.8 23 15.1 12 20 12 20Z" fill="currentColor" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <symbol id="search" viewBox="0 0 24 24">
+      <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+      <path d="M20 20l-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
     </symbol>
-    <symbol id="user" viewBox="0 0 24 24" fill="none">
-      <circle cx="12" cy="8.5" r="3.5" stroke="currentColor" stroke-width="1.75"/>
-      <path d="M5.5 20.25v-.5a5 5 0 0 1 5-5h3a5 5 0 0 1 5 5v.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    <symbol id="heart" viewBox="0 0 24 24">
+      <path d="M12 21s-7-4.6-9.2-9.1C1 8.2 3.3 5.5 6.3 5.2c1.7-.2 3.3.6 4.2 1.9.9-1.3 2.5-2.1 4.2-1.9 3 .3 5.3 3 3.5 6.7C19 16.4 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
     </symbol>
-    <symbol id="map-pin" viewBox="0 0 24 24" fill="none">
-      <path d="M12 21s6-5.4 6-11a6 6 0 1 0-12 0c0 5.6 6 11 6 11Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="12" cy="10" r="2.25" stroke="currentColor" stroke-width="1.75"/>
+    <symbol id="cart" viewBox="0 0 24 24">
+      <path d="M6 6h15l-2 9H7L6 6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M6 6 5 3H2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="9" cy="20" r="1.5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="18" cy="20" r="1.5" fill="none" stroke="currentColor" stroke-width="2"/>
     </symbol>
-    <symbol id="search" viewBox="0 0 24 24" fill="none">
-      <circle cx="10.5" cy="10.5" r="5.75" stroke="currentColor" stroke-width="1.75"/>
-      <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    <symbol id="truck" viewBox="0 0 24 24">
+      <path d="M3 7h11v10H3z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M14 10h4l3 3v4h-7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="7" cy="19" r="1.5" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="18" cy="19" r="1.5" fill="none" stroke="currentColor" stroke-width="2"/>
     </symbol>
-    <symbol id="trash" viewBox="0 0 24 24" fill="none">
-      <path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 1.75h6a2 2 0 0 0 2-1.75l1-12M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <symbol id="shield" viewBox="0 0 24 24">
+      <path d="M12 3 20 7v6c0 5-3.5 9-8 10-4.5-1-8-5-8-10V7z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="m9 12 2 2 4-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
-    <symbol id="lock" viewBox="0 0 24 24" fill="none">
-      <rect x="5" y="10.5" width="14" height="11" rx="2" stroke="currentColor" stroke-width="1.75"/>
-      <path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-      <circle cx="12" cy="15.5" r="1.25" fill="currentColor" stroke="none"/>
+    <symbol id="rotate-ccw" viewBox="0 0 24 24">
+      <path d="M3 12a9 9 0 1 0 3-6.7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M3 4v5h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
     </symbol>
-    <symbol id="zap" viewBox="0 0 24 24" fill="none">
-      <path d="M13 2 4 13.5h7L11 22l9-11.5h-7L13 2Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+    <symbol id="star" viewBox="0 0 24 24">
+      <path d="M12 2.8 14.9 9l6.7.6-5.1 4.4 1.6 6.5L12 17.5 5.9 20.5 7.5 14 2.4 9.6 9.1 9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
     </symbol>
-    <symbol id="share" viewBox="0 0 24 24" fill="none">
-      <circle cx="18" cy="5" r="2.75" stroke="currentColor" stroke-width="1.75"/>
-      <circle cx="6" cy="12" r="2.75" stroke="currentColor" stroke-width="1.75"/>
-      <circle cx="18" cy="19" r="2.75" stroke="currentColor" stroke-width="1.75"/>
-      <path d="M8.59 13.51 15.42 17.49M15.41 6.51 8.59 10.49" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+    <symbol id="gift" viewBox="0 0 24 24">
+      <path d="M20 12v9H4v-9" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M2 7h20v5H2z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M12 7v14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <path d="M12 7H7.5A2.5 2.5 0 0 1 5 4.5C5 3.1 6.1 2 7.5 2c2.2 0 3.5 2 4.5 5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M12 7h4.5A2.5 2.5 0 0 0 19 4.5C19 3.1 17.9 2 16.5 2c-2.2 0-3.5 2-4.5 5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
     </symbol>
-    <symbol id="external-link" viewBox="0 0 24 24" fill="none">
-      <path d="M14 5h5v5M10 14 19 5M7 19h10a2 2 0 0 0 2-2V9" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="star" viewBox="0 0 24 24" fill="none">
-      <path d="M12 3.25 14.62 9l6.63.58-5.06 4.06 1.74 6.61L12 17.93 6.06 20.24l1.74-6.61L2.74 9.58 9.38 9 12 3.25Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="truck" viewBox="0 0 24 24" fill="none">
-      <path d="M14 16V6H3v11h3.5m7.5 0h5V11l-3-3h-2M3 17h13" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-      <circle cx="8" cy="17" r="1.75" stroke="currentColor" stroke-width="1.75"/>
-      <circle cx="17" cy="17" r="1.75" stroke="currentColor" stroke-width="1.75"/>
-    </symbol>
-    <symbol id="shield" viewBox="0 0 24 24" fill="none">
-      <path d="M12 21c4.67-2.67 8-7 8-12V5l-8-3-8 3v4c0 5 3.33 9.33 8 12Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="home" viewBox="0 0 24 24" fill="none">
-      <path d="M3 10.5 12 3l9 7.5V21a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10.5Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="rotate-ccw" viewBox="0 0 24 24" fill="none">
-      <path d="M3 12a9 9 0 1 0 3-6.7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-      <path d="M3 4v5h5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="grid" viewBox="0 0 24 24" fill="none">
-      <rect x="3" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
-      <rect x="13.5" y="3" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
-      <rect x="3" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
-      <rect x="13.5" y="13.5" width="7.5" height="7.5" rx="1.5" stroke="currentColor" stroke-width="1.75"/>
-    </symbol>
-    <symbol id="list" viewBox="0 0 24 24" fill="none">
-      <path d="M9 6h12M9 12h12M9 18h12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-      <circle cx="5" cy="6" r="1.25" fill="currentColor"/>
-      <circle cx="5" cy="12" r="1.25" fill="currentColor"/>
-      <circle cx="5" cy="18" r="1.25" fill="currentColor"/>
-    </symbol>
-    <symbol id="play" viewBox="0 0 24 24" fill="none">
-      <path d="M8 5.5v13l11-6.5-11-6.5Z" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="coin" viewBox="0 0 24 24" fill="none">
-      <circle cx="12" cy="12" r="8.25" stroke="currentColor" stroke-width="1.75"/>
-      <path d="M12 7.75v8.5M9.75 12h4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-    </symbol>
-    <symbol id="clipboard" viewBox="0 0 24 24" fill="none">
-      <path d="M9 5h-.5a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-      <rect x="8" y="3" width="8" height="4" rx="1.25" stroke="currentColor" stroke-width="1.75"/>
-      <path d="M9 11h10M9 15h10M9 19h6" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-    </symbol>
-    <symbol id="gift" viewBox="0 0 24 24" fill="none">
-      <rect x="3" y="11" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.75"/>
-      <path d="M12 11v12M3 16h18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-      <path d="M12 11h-1.5a3.25 3.25 0 0 1 0-6.5c1.85 0 2.9 1 3.5 2.2.6-1.2 1.65-2.2 3.5-2.2a3.25 3.25 0 0 1 0 6.5H12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="check" viewBox="0 0 24 24" fill="none">
-      <path d="m5 12.5 4.5 4L19 7" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="medal" viewBox="0 0 24 24" fill="none">
-      <circle cx="12" cy="14" r="5.25" stroke="currentColor" stroke-width="1.75"/>
-      <path d="M8.5 8.5 6 3l4.5 2L12 9l1.5-4L18 3l-2.5 5.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M10.5 14.25 12 15.5l2.5-3" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-    </symbol>
-    <symbol id="age-1" viewBox="0 0 24 24" fill="none">
-      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
-      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">1</text>
-    </symbol>
-    <symbol id="age-2" viewBox="0 0 24 24" fill="none">
-      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
-      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">2</text>
-    </symbol>
-    <symbol id="age-3" viewBox="0 0 24 24" fill="none">
-      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
-      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">3</text>
-    </symbol>
-    <symbol id="age-4" viewBox="0 0 24 24" fill="none">
-      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
-      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">4</text>
-    </symbol>
-    <symbol id="age-5" viewBox="0 0 24 24" fill="none">
-      <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.75"/>
-      <text x="12" y="16" text-anchor="middle" fill="currentColor" font-family="Nunito,system-ui,sans-serif" font-size="13" font-weight="800">5</text>
-    </symbol>
-    <symbol id="age-6" viewBox="0 0 24 24" fill="none">
-      <circle cx="8" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
-      <circle cx="16" cy="9" r="2.5" stroke="currentColor" stroke-width="1.5"/>
-      <circle cx="8" cy="16" r="2.5" stroke="currentColor" stroke-width="1.5"/>
-      <circle cx="16" cy="16" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+    <symbol id="medal" viewBox="0 0 24 24">
+      <path d="M8 2h8l-2 6H10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      <circle cx="12" cy="16" r="5" fill="none" stroke="currentColor" stroke-width="2"/>
     </symbol>
   </svg>
 
@@ -149,7 +74,7 @@
     </div>
     <div class="topbar-right">
       <span class="loc-chip" title="Регион"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg>Казахстан</span>
-      <a href="favorites.html" class="icon-pill" aria-label="Избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#map-pin" href="#map-pin"></use></svg><span class="badge">12</span></a>
+      <a href="favorites.html" class="icon-pill" aria-label="Избранное"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#heart" href="#heart"></use></svg><span class="badge">12</span></a>
       <a href="cart.html" class="icon-pill" aria-label="Корзина"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#cart" href="#cart"></use></svg><span class="badge">3</span></a>
       <a href="profile.html" class="user-chip">
         <span class="avatar"><img src="photo/Мишка товар.png" alt="" class="avatar-photo"></span>
@@ -166,10 +91,10 @@
       <div class="card menu">
         <nav>
           <a class="active" href="index.html"><span class="menu-icon"><svg class="icon icon--sm" aria-hidden="true"><use xlink:href="#home" href="#home"></use></svg></span>Главная</a>
-          <a href="catalog.html"><span class="menu-icon"><img src="photo/Категория МАШИНКИ.png" alt=""></span>Каталог</a>
-          <a href="quiz.html"><span class="menu-icon"><img src="photo/Категория РАЗВИВАЮШИЕ.png" alt=""></span>Подобрать игрушку<span class="tag">NEW</span></a>
+          <a href="catalog.html"><span class="menu-icon"><img src="photo/Машинки.png" alt=""></span>Каталог</a>
+          <a href="quiz.html"><span class="menu-icon"><img src="photo/Развиваюшие.png" alt=""></span>Подобрать игрушку<span class="tag">NEW</span></a>
           <a href="promo.html"><span class="menu-icon"><img src="photo/скидка 20проц.png" alt=""></span>Акции</a>
-          <a href="promo.html"><span class="menu-icon"><img src="photo/Подарок фото.png" alt=""></span>Подарочный режим</a>
+          <a href="promo.html"><span class="menu-icon"><img src="photo/скидка 20проц.png" alt=""></span>Подарочный режим</a>
           <a href="bonuses.html"><span class="menu-icon"><img src="photo/Бонусы за покупку.png" alt=""></span>Бонусы и уровни</a>
         </nav>
       </div>
@@ -208,29 +133,29 @@
         </div>
         <div class="hero-benefits">
           <div class="benefit-card">
-            <div class="benefit-ico"><img src="photo/Машина товар.png" alt=""></div>
+            <div class="benefit-ico"><svg class="icon icon--xl" aria-hidden="true"><use xlink:href="#truck" href="#truck"></use></svg></div>
             <div><strong>Быстрая доставка</strong><div class="muted">По всему Казахстану</div></div>
           </div>
           <div class="benefit-card">
-            <div class="benefit-ico"><img src="photo/Лого пнг.png" alt=""></div>
+            <div class="benefit-ico"><svg class="icon icon--xl" aria-hidden="true"><use xlink:href="#shield" href="#shield"></use></svg></div>
             <div><strong>Безопасные игрушки</strong><div class="muted">Сертифицированные товары</div></div>
           </div>
           <div class="benefit-card">
-            <div class="benefit-ico"><img src="photo/Подарок фото.png" alt=""></div>
+            <div class="benefit-ico"><svg class="icon icon--xl" aria-hidden="true"><use xlink:href="#rotate-ccw" href="#rotate-ccw"></use></svg></div>
             <div><strong>Простой возврат</strong><div class="muted">14 дней без лишних слов</div></div>
           </div>
         </div>
       </section>
 
       <div class="category-strip">
-        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Категория МАШИНКИ.png" alt=""></div>Машинки</a>
-        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Категория КУКЛЫ.png" alt=""></div>Куклы</a>
-        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Категория КОНСТРУКТОРЫ.png" alt=""></div>Конструкторы</a>
-        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Категория ТВОРЧЕСТВО.png" alt=""></div>Творчество</a>
-        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Категория НАСТОЛЬНЫЕ ИГРЫ.png" alt=""></div>Настольные</a>
-        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Категория АКТИВНЫЕ ИГРЫ.png" alt=""></div>Активные игры</a>
-        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Категория РАЗВИВАЮШИЕ.png" alt=""></div>Развивающие</a>
-        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Категоия МЯГКИЕ ИГРУШКИ.png" alt=""></div>Мягкие</a>
+        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Машинки.png" alt=""></div>Машинки</a>
+        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Куклы.png" alt=""></div>Куклы</a>
+        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Конструкторы.png" alt=""></div>Конструкторы</a>
+        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Творчество.png" alt=""></div>Творчество</a>
+        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Настольные.png" alt=""></div>Настольные</a>
+        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Активные игры.png" alt=""></div>Активные игры</a>
+        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Развиваюшие.png" alt=""></div>Развивающие</a>
+        <a class="cat-tile" href="catalog.html"><div class="cat-tile-img"><img src="photo/Мягкие.png" alt=""></div>Мягкие</a>
       </div>
 
       <div class="promo-banner-grid">
